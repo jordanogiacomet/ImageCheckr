@@ -1,0 +1,36 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.so
+
+# Distribution / packaging
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Logs / misc
+*.log
+pip-log.txt
+pip-wheel-metadata/
+
+# IDEs / editors
+.idea/
+.vscode/
+*.code-workspace
+
+# OS specific
+.DS_Store
+
+# Generated data
+data/uploads/
+!data/uploads/.gitkeep
+data/reports/
+!data/reports/.gitkeep
